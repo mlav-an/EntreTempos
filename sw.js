@@ -12,7 +12,7 @@
    é isso que faz o navegador ir buscar a versão nova.
    ------------------------------------------------------------------ */
 
-const VERSAO = "entretempos-v61";
+const VERSAO = "entretempos-v63";
 
 const FICHEIROS = [
   "./",
